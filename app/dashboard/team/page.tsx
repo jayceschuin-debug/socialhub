@@ -1,0 +1,1 @@
+export default function Team(){return <><div className="top"><div><div className="muted">Workspace</div><h1>Team</h1></div></div><div className="card"><h2>Team members</h2><p className="muted">Team invitations will be stored in the SocialHub database after the workspace tables are added.</p></div></>}
